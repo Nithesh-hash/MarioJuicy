@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!data/|public/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
