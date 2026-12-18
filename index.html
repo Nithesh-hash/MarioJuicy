@@ -132,6 +132,16 @@
     .font-croissant {
       font-family: "Croissant One", serif;
     }
+    @font-face {
+      font-family: "Bushi Retro";
+      src: url("./public/fonts/bushi-retro/BushiRetroDemo-Regular.otf") format("opentype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    .font-bushi {
+      font-family: "Bushi Retro", serif;
+    }
     html {
       scroll-padding-top: 8.5rem;
     }
@@ -722,7 +732,7 @@
             <span class="font-label text-label-sm uppercase tracking-widest text-citrus-orange tabular-nums">${numLabel}</span>
             <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface-variant tabular-nums">${String(g.items.length).padStart(2, '0')} ITEMS</span>
           </div>
-          <h3 class="font-croissant text-headline-lg-mobile md:text-headline-lg text-warm-cream uppercase">${g.cat.replace(/^\d+\.\s*/, '')}</h3>
+          <h3 class="font-bushi text-headline-lg-mobile md:text-headline-lg text-warm-cream uppercase">${g.cat.replace(/^\d+\.\s*/, '')}</h3>
         `;
         rightCol.appendChild(hdr);
 
