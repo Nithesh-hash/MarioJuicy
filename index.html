@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MARIO JUICY — A Freshness in Motion Experience</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'deep-forest': '#260B10',
+            'dark-botanical': '#3A1118',
+            'almost-black-green': '#160709',
+            'citrus-orange': '#FF7A00',
+            'mango-yellow': '#FFB800',
+            'fresh-lime': '#91DB2A',
+            'warm-cream': '#F6EFE2',
+            'strawberry-red': '#C93B4B',
+            'light-primary': '#3A1118',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#260B10',
+            'light-on-primary-container': '#F2B8C0',
+            'light-secondary': '#994700',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#FB7800',
+            'light-on-secondary-container': '#592600',
+            'light-tertiary': '#132500',
+            'light-on-tertiary': '#FFFFFF',
+            'light-surface': '#F6EFE2',
+            'light-surface-container-low': '#EDE5D5',
+            'light-surface-container': '#E4DCCB',
+            'light-surface-container-high': '#DBD2C0',
+            'light-on-surface': '#131E18',
+            'light-on-surface-variant': '#414943',
+            'light-outline': '#717972',
+            'light-outline-variant': '#C1C8C1',
+            'dark-primary': '#F2B8C0',
+            'dark-on-primary': '#260B10',
+            'dark-primary-container': '#3A1118',
+            'dark-on-primary-container': '#FFD9DE',
+            'dark-secondary': '#FF7A00',
+            'dark-on-secondary': '#160709',
+            'dark-secondary-container': '#BF5A00',
+            'dark-on-secondary-container': '#070606',
+            'dark-tertiary': '#91DB2A',
+            'dark-on-tertiary': '#102000',
+            'dark-surface': '#160709',
+            'dark-surface-dim': '#0F0406',
+            'dark-surface-container-lowest': '#0F0406',
+            'dark-surface-container-low': '#260B10',
+            'dark-surface-container': '#3A1118',
+            'dark-surface-container-high': '#4A1820',
+            'dark-surface-container-highest': '#5C202A',
+            'dark-on-surface': '#F6EFE2',
+            'dark-on-surface-variant': '#D8C3C6',
+            'dark-outline': '#8C434E',
+            'dark-outline-variant': '#4D1D25',
+          },
+          borderRadius: {
+            'none': '0px',
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '12px',
+            'lg': '16px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'gutter-2xl': '48px',
+            'section': '80px',
+            'section-mobile': '48px',
+            'page-margin': '48px',
+            'page-margin-mobile': '20px',
+          },
+          fontFamily: {
+            'display': ['"Archivo"', 'sans-serif'],
+            'headline': ['"Archivo"', 'sans-serif'],
+            'title': ['"Alata"', 'sans-serif'],
+            'body': ['"Alata"', 'sans-serif'],
+            'label': ['"Alata"', 'sans-serif'],
+          },
+          fontSize: {
+            'display-xl': ['84px', { lineHeight: '84px', letterSpacing: '-2px', fontWeight: '800' }],
+            'display-xl-mobile': ['36px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+            'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '800' }],
+            'display-lg-mobile': ['30px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+            'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '400' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '400' }],
+            'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '450ms',
+            'product-switch': '500ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+            'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+            'product-switch': 'cubic-bezier(0.22, 1, 0.36, 1)',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: "Croissant One";
+      src: url("./public/fonts/croissant-one/CroissantOne-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    .font-croissant {
+      font-family: "Croissant One", serif;
+    }
+    html {
+      scroll-padding-top: 8.5rem;
+    }
+    .menu-cat-section {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 650px;
+    }
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .font-serif-italic {
+      font-family: "Libre Bodoni", serif;
+      font-style: italic;
+    }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 36s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+    }
+    .hero-line-mask { overflow: hidden; display: block; }
+    .hero-line-inner { display: inline-block; will-change: transform; }
+    #live-word {
+      display: inline-block;
+      transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.45s ease, filter 0.45s ease;
+    }
+    #live-word.is-out {
+      transform: translateY(-65%);
+      opacity: 0;
+      filter: blur(6px);
+    }
+    #live-word.is-in {
+      transform: translateY(65%);
+      opacity: 0;
+      filter: blur(6px);
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-on-scroll { opacity: 1; transform: none; transition: none; }
+    }
+    #kvart-cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 18px;
+      height: 18px;
+      border: 1.5px solid #FF7A00;
+      border-radius: 9999px;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: width 0.2s ease, height 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+      opacity: 0;
+    }
+    #kvart-cursor.is-active {
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255, 122, 0, 0.14);
+    }
+    @media (pointer: fine) {
+      *, *::before, *::after { cursor: none !important; }
+    }
+    #menu-jump-bar {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    #menu-jump-bar::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-almost-black-green text-warm-cream font-body antialiased selection:bg-citrus-orange selection:text-almost-black-green overflow-x-hidden">
+
+  <!-- FLOATING PILL EDITORIAL HEADER -->
+  <header class="sticky top-4 z-40 w-full px-page-margin-mobile md:px-page-margin">
+    <div class="max-w-6xl mx-auto rounded-full bg-[#2A1116] text-warm-cream border border-[#543039] shadow-[0_12px_35px_rgba(0,0,0,0.55)] px-gutter-md sm:px-gutter-lg py-gutter-xs sm:py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <a href="#hero" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="./public/images/mario-juicy-logo.png" alt="Mario Juicy" class="h-10 sm:h-12 w-auto object-contain block">
+        <span class="font-display font-bold text-sm sm:text-base uppercase tracking-tight text-warm-cream">MARIO JUICY</span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#hero" class="font-label text-label-sm uppercase tracking-widest text-warm-cream/85 hover:text-citrus-orange transition-colors duration-state-change">HOME</a>
+        <a href="#menu" class="font-label text-label-sm uppercase tracking-widest text-citrus-orange hover:text-warm-cream transition-colors duration-state-change">MENU</a>
+        <a href="#gallery" class="font-label text-label-sm uppercase tracking-widest text-warm-cream/85 hover:text-citrus-orange transition-colors duration-state-change">GALLERY</a>
+        <a href="#visit" class="font-label text-label-sm uppercase tracking-widest text-warm-cream/85 hover:text-citrus-orange transition-colors duration-state-change">VISIT</a>
+      </nav>
+
+      <a href="#menu" class="hidden md:inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-citrus-orange text-almost-black-green font-label text-label-sm uppercase tracking-widest hover:bg-mango-yellow transition-colors duration-state-change shrink-0">
+        EXPLORE
+      </a>
+
+      <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Open navigation menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-[#543039] text-warm-cream hover:border-citrus-orange">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav-panel" hidden aria-label="Mobile Navigation" class="md:hidden max-w-6xl mx-auto mt-gutter-xs rounded-2xl bg-[#2A1116] text-warm-cream border border-[#543039] shadow-[0_12px_35px_rgba(0,0,0,0.55)] px-gutter-lg py-gutter-md flex flex-col gap-gutter-xs">
+      <a href="#hero" class="mobile-nav-link min-h-[44px] flex items-center font-label text-label-lg uppercase tracking-widest text-warm-cream">HOME</a>
+      <a href="#menu" class="mobile-nav-link min-h-[44px] flex items-center font-label text-label-lg uppercase tracking-widest text-citrus-orange">MENU</a>
+      <a href="#gallery" class="mobile-nav-link min-h-[44px] flex items-center font-label text-label-lg uppercase tracking-widest text-warm-cream">GALLERY</a>
+      <a href="#visit" class="mobile-nav-link min-h-[44px] flex items-center font-label text-label-lg uppercase tracking-widest text-warm-cream">VISIT</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO — INTERACTIVE PARTICLE LOGO + EDITORIAL OPENING -->
+    <section id="hero" aria-label="Main Hero" class="relative min-h-[85vh] w-full bg-almost-black-green px-page-margin-mobile md:px-page-margin py-gutter-xl flex flex-col justify-between border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl my-auto py-gutter-xl">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex items-baseline gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface-variant">ALWAYS</span>
+            <span class="overflow-hidden inline-flex items-baseline">
+              <span id="live-word" class="font-label text-label-sm uppercase tracking-widest text-citrus-orange">FRESH.</span>
+            </span>
+          </div>
+
+          <h1 class="font-display text-display-xl-mobile md:text-display-lg text-warm-cream uppercase leading-none">
+            <span class="hero-line-mask"><span class="hero-line-inner">FRESHNESS,</span></span>
+            <span class="hero-line-mask"><span class="hero-line-inner">SERVED</span></span>
+            <span class="hero-line-mask"><span class="hero-line-inner font-serif-italic lowercase text-citrus-orange font-normal">differently.</span></span>
+          </h1>
+
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            Discover refreshing beverages, delicious shakes and irresistible treats at Mario Juicy.
+          </p>
+          <div>
+            <a href="#menu" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-citrus-orange text-almost-black-green font-label text-label-lg uppercase tracking-widest transition-transform duration-state-change hover:scale-105 shrink-0">
+              <span>Explore Menu</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex justify-center">
+          <canvas id="logo-particle-canvas" class="w-full max-w-xl h-[240px] sm:h-[300px] md:h-[340px] cursor-crosshair touch-none block"></canvas>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto w-full flex items-center justify-between pt-gutter-lg border-t border-dark-outline-variant">
+        <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface-variant">
+          GST INCLUDED · HALAL CERTIFIED
+        </span>
+      </div>
+    </section>
+
+    <!-- GIANT KINETIC MARQUEE -->
+    <section aria-label="Menu Highlights Marquee" class="w-full bg-deep-forest border-b border-dark-outline-variant py-gutter-xl overflow-hidden">
+      <div class="marquee-track items-center gap-gutter-xl">
+        <span class="font-display text-display-lg-mobile md:text-display-lg text-warm-cream uppercase whitespace-nowrap">FRESH JUICES</span>
+        <span class="font-label text-title-lg text-citrus-orange">·</span>
+        <span class="font-serif-italic text-display-lg-mobile md:text-display-lg text-mango-yellow whitespace-nowrap">real flavour</span>
+        <span class="font-label text-title-lg text-citrus-orange">·</span>
+        <span class="font-display text-display-lg-mobile md:text-display-lg text-warm-cream uppercase whitespace-nowrap">MADE TO REFRESH</span>
+        <span class="font-label text-title-lg text-citrus-orange">·</span>
+        <span class="font-serif-italic text-display-lg-mobile md:text-display-lg text-citrus-orange whitespace-nowrap">mario juicy</span>
+        <span class="font-label text-title-lg text-citrus-orange">·</span>
+        <span class="font-display text-display-lg-mobile md:text-display-lg text-warm-cream uppercase whitespace-nowrap">FRESH JUICES</span>
+        <span class="font-label text-title-lg text-citrus-orange">·</span>
+        <span class="font-serif-italic text-display-lg-mobile md:text-display-lg text-mango-yellow whitespace-nowrap">real flavour</span>
+        <span class="font-label text-title-lg text-citrus-orange">·</span>
+        <span class="font-display text-display-lg-mobile md:text-display-lg text-warm-cream uppercase whitespace-nowrap">MADE TO REFRESH</span>
+        <span class="font-label text-title-lg text-citrus-orange">·</span>
+        <span class="font-serif-italic text-display-lg-mobile md:text-display-lg text-citrus-orange whitespace-nowrap">mario juicy</span>
+      </div>
+    </section>
+
+    <!-- (03) MENU — ALL 344 ITEMS -->
+    <section id="menu" aria-label="Complete Digital Menu" class="w-full bg-almost-black-green px-page-margin-mobile md:px-page-margin py-section-mobile md:py-section border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+          <span class="font-label text-label-sm uppercase tracking-widest text-citrus-orange">MENU</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 items-end gap-gutter-xl">
+          <div class="md:col-span-7 flex flex-col gap-gutter-sm">
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-warm-cream uppercase">
+              SOMETHING FRESH. <span class="font-serif-italic lowercase text-citrus-orange font-normal">something delicious.</span>
+            </h2>
+            <p class="font-body text-body-lg text-dark-on-surface-variant">
+              Explore the Mario Juicy collection.
+            </p>
+          </div>
+          <div class="md:col-span-5 flex justify-end">
+            <form id="menu-search-form" role="search" class="flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-low border border-dark-outline-variant focus-within:border-citrus-orange w-full">
+              <span class="material-symbols-outlined text-dark-on-surface-variant" aria-hidden="true">search</span>
+              <input id="menu-search-input" type="search" aria-label="Search all 344 menu items" placeholder="Filter 344 items (e.g. Oreo, Falooda, Burger)..." class="w-full bg-transparent border-none text-warm-cream placeholder-dark-on-surface-variant font-body text-body-md focus:ring-0 p-0">
+            </form>
+          </div>
+        </div>
+
+        <div class="w-full flex flex-wrap items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md rounded-md bg-deep-forest border border-dark-outline-variant">
+          <span class="font-label text-label-sm uppercase tracking-widest text-mango-yellow">GST INCLUDED PRICE</span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-citrus-orange">BUY 1 GET 1 FREE (MENU 01)</span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-warm-cream">ALL JUICE &amp; MILKSHAKE WITH ICE CREAM RS. 20/- EXTRA</span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface-variant">PARCEL CHARGE EXTRA RS. 5 (PER GLASS)</span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-fresh-lime">HALAL CERTIFIED</span>
+        </div>
+
+        <div id="menu-jump-bar" class="sticky top-[84px] md:top-[92px] z-30 bg-almost-black-green flex items-center gap-gutter-sm overflow-x-auto py-gutter-md px-gutter-xs mb-gutter-lg border-b border-dark-outline-variant whitespace-nowrap" aria-label="Jump to Menu Category"></div>
+        <div id="menu-sections-root" class="flex flex-col gap-gutter-2xl"></div>
+
+        <p id="menu-empty" hidden class="font-body text-body-lg text-dark-on-surface-variant py-gutter-xl text-center">
+          No menu items match your search. Clear the search box to view all 344 items.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md rounded-md bg-deep-forest border border-dark-outline-variant mt-gutter-lg">
+          <p class="font-body text-body-md text-warm-cream"><strong>Parcel Charge:</strong> Extra ₹5 for each glass.</p>
+          <p class="font-body text-body-md text-warm-cream"><strong>Add-on:</strong> All juice and milkshake with ice cream — ₹20 extra.</p>
+          <p class="font-body text-body-md text-mango-yellow"><strong>Pricing:</strong> GST Included Price.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- (04) GALLERY & ABOUT -->
+    <section id="gallery" aria-label="About and Gallery" class="w-full bg-deep-forest px-page-margin-mobile md:px-page-margin py-section-mobile md:py-section border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-2xl">
+        <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+          <span class="font-label text-label-sm uppercase tracking-widest text-mango-yellow">INSIDE MARIO JUICY</span>
+        </div>
+
+        <h2 class="font-display text-display-lg-mobile md:text-display-lg text-warm-cream uppercase max-w-3xl text-balance">
+          HERE FRESHNESS <span class="font-serif-italic lowercase text-citrus-orange font-normal">knows</span> NO SHORTCUTS.
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+          <button type="button" class="gallery-trigger md:col-span-6 group rounded-lg overflow-hidden border border-dark-outline-variant text-left" data-img="./public/images/shop-exterior.jpg" data-caption="Mario Juicy — Shop Exterior, Vaniyambadi">
+            <img src="./public/images/shop-exterior.jpg" alt="Mario Juicy shop exterior" class="w-full h-80 object-cover transition-transform duration-surface-enter group-hover:scale-105 block">
+            <div class="p-gutter-md bg-almost-black-green border-t border-dark-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase tracking-widest text-warm-cream">01 · SHOP EXTERIOR</span>
+              <span class="material-symbols-outlined text-citrus-orange" aria-hidden="true">zoom_out_map</span>
+            </div>
+          </button>
+          <button type="button" class="gallery-trigger md:col-span-6 group rounded-lg overflow-hidden border border-dark-outline-variant text-left" data-img="./public/images/shop-interior.jpg" data-caption="Mario Juicy — Shop Interior, Vaniyambadi">
+            <img src="./public/images/shop-interior.jpg" alt="Mario Juicy shop interior" class="w-full h-80 object-cover transition-transform duration-surface-enter group-hover:scale-105 block">
+            <div class="p-gutter-md bg-almost-black-green border-t border-dark-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase tracking-widest text-warm-cream">02 · SHOP INTERIOR</span>
+              <span class="material-symbols-outlined text-citrus-orange" aria-hidden="true">zoom_out_map</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- (05) VISIT & CONTACT -->
+    <section id="visit" aria-label="Visit and Contact" class="scroll-mt-28 w-full bg-almost-black-green px-page-margin-mobile md:px-page-margin py-section-mobile md:py-section border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-2xl">
+        <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+          <span class="font-label text-label-sm uppercase tracking-widest text-fresh-lime">VISIT</span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface-variant">VANIYAMBADI, TAMIL NADU</span>
+        </div>
+
+        <h2 class="font-display text-display-lg-mobile md:text-display-lg text-warm-cream uppercase">
+          STOP BY FOR A <span class="font-serif-italic lowercase text-citrus-orange font-normal">fresh pour.</span>
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-2xl border-t border-dark-outline-variant pt-gutter-xl">
+          <div class="flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase tracking-widest text-citrus-orange">ADDRESS</span>
+            <p class="font-body text-body-lg text-warm-cream">MJH8+RH5, Malang Rd, Muslimpur, Vaniyambadi, Tamil Nadu 635751</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=MJH8%2BRH5,+Malang+Rd,+Muslimpur,+Vaniyambadi,+Tamil+Nadu+635751" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm uppercase tracking-widest text-warm-cream underline underline-offset-4 hover:text-citrus-orange">OPEN MAP ↗</a>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm uppercase tracking-widest text-mango-yellow">OPENING HOURS</span>
+            <p class="font-body text-body-lg text-warm-cream">10:00 AM – 10:00 PM</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Open daily</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-almost-black-green px-page-margin-mobile md:px-page-margin py-gutter-2xl">
+    <div class="max-w-7xl mx-auto flex flex-col gap-gutter-2xl">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-xl">
+        <p class="font-display text-display-lg-mobile md:text-display-lg text-warm-cream uppercase">
+          SEE YOU AT <span class="font-serif-italic lowercase text-citrus-orange font-normal">Mario Juicy.</span>
+        </p>
+        <a href="#hero" class="font-label text-label-sm uppercase tracking-widest text-warm-cream hover:text-citrus-orange">BACK TO TOP ↑</a>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface-variant">© 2026 MARIO JUICY. ALL RIGHTS RESERVED.</span>
+        <span class="font-label text-label-sm tracking-widest text-dark-on-surface-variant flex items-center gap-gutter-xs">
+          Designed and Developed by
+          <a href="https://www.linkedin.com/in/nithesh-kumar-t-b4028130a/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-white font-bold uppercase hover:text-citrus-orange transition-colors">
+            <img src="./public/images/nikzenx-logo.jpg" alt="NIKZENX" class="h-5 w-5 rounded-sm object-cover inline-block">
+            NIKZENX
+          </a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT DETAIL MODAL & GALLERY LIGHTBOX -->
+  <dialog id="detail-modal" aria-labelledby="detail-modal-title" class="bg-dark-surface-container-low text-warm-cream border border-dark-outline-variant rounded-lg p-gutter-xl max-w-2xl w-full backdrop:bg-almost-black-green/80">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-lg">
+      <div>
+        <span id="detail-modal-cat" class="font-label text-label-sm uppercase tracking-widest text-citrus-orange block mb-gutter-xs">[Category]</span>
+        <h2 id="detail-modal-title" class="font-display text-headline-md text-warm-cream">[Item Name]</h2>
+      </div>
+      <button id="detail-modal-close" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline-variant text-warm-cream hover:border-citrus-orange">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </header>
+    <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-lg items-center mb-gutter-xl">
+      <img id="detail-modal-img" src="" alt="Selected menu item" class="sm:col-span-5 w-full h-48 object-cover rounded-sm border border-dark-outline-variant">
+      <p id="detail-modal-desc" class="sm:col-span-7 font-body text-body-md text-dark-on-surface-variant">[Description]</p>
+    </div>
+    <footer class="flex items-center justify-between border-t border-dark-outline-variant pt-gutter-lg">
+      <span id="detail-modal-price" class="font-title text-title-lg text-mango-yellow tabular-nums">[Price]</span>
+      <button id="detail-modal-done" type="button" class="px-gutter-xl py-gutter-sm rounded-full bg-citrus-orange text-almost-black-green font-label text-label-lg uppercase tracking-widest">
+        <span>Close</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <dialog id="lightbox-modal" aria-label="Gallery Lightbox" class="bg-almost-black-green text-warm-cream border border-dark-outline-variant rounded-lg p-gutter-lg max-w-4xl w-full backdrop:bg-almost-black-green/90">
+    <div class="flex items-center justify-between mb-gutter-md">
+      <span id="lightbox-caption" class="font-label text-label-sm uppercase tracking-widest text-warm-cream">[Gallery]</span>
+      <button id="lightbox-close" type="button" aria-label="Close lightbox" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline-variant text-warm-cream hover:border-citrus-orange">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <img id="lightbox-img" src="" alt="Enlarged gallery view" class="w-full max-h-[70vh] object-contain rounded-sm">
+  </dialog>
+
+  <script src="./data/menu-data.js?v=5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script>
+    (function () {
+      // Mobile Navigation Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobilePanel = document.getElementById('mobile-nav-panel');
+      if (mobileBtn && mobilePanel) {
+        mobileBtn.addEventListener('click', function () {
+          const open = mobilePanel.hidden;
+          mobilePanel.hidden = !open;
+          mobileBtn.setAttribute('aria-expanded', String(open));
+          mobileBtn.querySelector('.material-symbols-outlined').textContent = open ? 'close' : 'menu';
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobilePanel.hidden = true;
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileBtn.querySelector('.material-symbols-outlined').textContent = 'menu';
+          });
+        });
+      }
+
+      // 1. Editorial Hero Staggered Reveal & Live Word Cycling
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReduced && window.gsap) {
+        gsap.from('.hero-line-inner', {
+          y: '110%',
+          duration: 0.9,
+          stagger: 0.12,
+          ease: 'power4.out'
+        });
+      }
+      // 1b. Interactive Particle Logo Hero (samples ./public/images/mario-juicy-logo.png)
+      const logoCanvas = document.getElementById('logo-particle-canvas');
+      if (logoCanvas) {
+        const ctx = logoCanvas.getContext('2d');
+        const logoImg = new Image();
+        logoImg.src = './public/images/mario-juicy-logo.png';
+        logoImg.onload = function () {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          const cw = logoCanvas.clientWidth || 560;
+          const ch = logoCanvas.clientHeight || 320;
+          logoCanvas.width = cw * dpr;
+          logoCanvas.height = ch * dpr;
+          ctx.scale(dpr, dpr);
+
+          const off = document.createElement('canvas');
+          off.width = cw;
+          off.height = ch;
+          const octx = off.getContext('2d');
+          const scale = Math.min((cw * 0.92) / logoImg.width, (ch * 0.92) / logoImg.height);
+          const dw = logoImg.width * scale;
+          const dh = logoImg.height * scale;
+          const dx = (cw - dw) / 2;
+          const dy = (ch - dh) / 2;
+          octx.drawImage(logoImg, dx, dy, dw, dh);
+
+          if (prefersReduced) {
+            ctx.drawImage(off, 0, 0);
+            return;
+          }
+
+          const imgData = octx.getImageData(0, 0, cw, ch).data;
+          const step = window.innerWidth < 768 ? 4 : 3;
+          const particles = [];
+          for (let y = 0; y < ch; y += step) {
+            for (let x = 0; x < cw; x += step) {
+              const i = (y * cw + x) * 4;
+              const r = imgData[i], g = imgData[i + 1], b = imgData[i + 2], a = imgData[i + 3];
+              // Skip transparent or pure white background pixels
+              if (a > 128 && !(r > 235 && g > 235 && b > 235)) {
+                particles.push({
+                  ox: x, oy: y, x: x, y: y, vx: 0, vy: 0,
+                  color: `rgb(${r},${g},${b})`,
+                  size: step * 0.85
+                });
+              }
+            }
+          }
+
+          const pointer = { x: -9999, y: -9999, radius: 75 };
+          function updatePointer(clientX, clientY) {
+            const rect = logoCanvas.getBoundingClientRect();
+            pointer.x = clientX - rect.left;
+            pointer.y = clientY - rect.top;
+          }
+          logoCanvas.addEventListener('mousemove', function (e) { updatePointer(e.clientX, e.clientY); });
+          logoCanvas.addEventListener('mouseleave', function () { pointer.x = -9999; pointer.y = -9999; });
+          logoCanvas.addEventListener('touchmove', function (e) {
+            if (e.touches[0]) updatePointer(e.touches[0].clientX, e.touches[0].clientY);
+          }, { passive: true });
+          logoCanvas.addEventListener('touchend', function () { pointer.x = -9999; pointer.y = -9999; });
+
+          let canvasVisible = true;
+          if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function (entries) {
+              const wasVisible = canvasVisible;
+              canvasVisible = entries[0].isIntersecting;
+              if (canvasVisible && !wasVisible) requestAnimationFrame(tick);
+            }, { threshold: 0.01 }).observe(logoCanvas);
+          }
+
+          function tick() {
+            if (!canvasVisible) return;
+            ctx.clearRect(0, 0, cw, ch);
+            for (let i = 0; i < particles.length; i++) {
+              const p = particles[i];
+              const dxp = p.x - pointer.x;
+              const dyp = p.y - pointer.y;
+              const dist = Math.hypot(dxp, dyp);
+              if (dist < pointer.radius && dist > 0.01) {
+                const force = (pointer.radius - dist) / pointer.radius;
+                p.vx += (dxp / dist) * force * 6.5;
+                p.vy += (dyp / dist) * force * 6.5;
+              }
+              p.vx += (p.ox - p.x) * 0.08;
+              p.vy += (p.oy - p.y) * 0.08;
+              p.vx *= 0.82;
+              p.vy *= 0.82;
+              p.x += p.vx;
+              p.y += p.vy;
+              ctx.fillStyle = p.color;
+              ctx.fillRect(p.x, p.y, p.size, p.size);
+            }
+            requestAnimationFrame(tick);
+          }
+          tick();
+        };
+      }
+      const liveWordEl = document.getElementById('live-word');
+      const liveWords = ['FRESH.', 'JUICY.', 'REFRESHING.', 'IRRESISTIBLE.'];
+      let liveIdx = 0;
+      if (liveWordEl && !prefersReduced) {
+        setInterval(function () {
+          liveWordEl.classList.add('is-out');
+          setTimeout(function () {
+            liveIdx = (liveIdx + 1) % liveWords.length;
+            liveWordEl.textContent = liveWords[liveIdx];
+            liveWordEl.classList.remove('is-out');
+            liveWordEl.classList.add('is-in');
+            requestAnimationFrame(function () {
+              requestAnimationFrame(function () {
+                liveWordEl.classList.remove('is-in');
+              });
+            });
+          }, 380);
+        }, 2400);
+      }
+
+      const dayData = [
+        { num: '07', sub: '01 / MORNING · 07:00', title: 'FIRST <span class="font-serif-italic lowercase text-citrus-orange font-normal">citrus press.</span>', desc: 'Sweet Lime, Fresh Orange, and Ginger Lime pressed crisp to start the morning in Vaniyambadi.' },
+        { num: '12', sub: '02 / NOON · 12:00', title: 'CHILLED <span class="font-serif-italic lowercase text-mango-yellow font-normal">mango nectar.</span>', desc: 'Beat the afternoon heat with Fresh Lime, Tender Coconut Milkshake, and Mango Smoothie.' },
+        { num: '18', sub: '03 / EVENING · 18:00', title: 'SHAKES &amp; <span class="font-serif-italic lowercase text-citrus-orange font-normal">burgers.</span>', desc: 'Friends gather for Brownie Oreo, Peri Peri Chicken Burgers, Fried Momos, and Club Sandwiches.' },
+        { num: '22', sub: '04 / NIGHT · 22:00', title: 'LATE NIGHT <span class="font-serif-italic lowercase text-fresh-lime font-normal">falooda.</span>', desc: 'Royal Falooda, Mario Delights, and Puttu Icecream to close out the night.' }
+      ];
+      document.querySelectorAll('.day-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const d = dayData[Number(tab.getAttribute('data-day'))];
+          document.getElementById('day-big-num').textContent = d.num;
+          document.getElementById('day-sub').textContent = d.sub;
+          document.getElementById('day-title').innerHTML = d.title;
+          document.getElementById('day-desc').textContent = d.desc;
+          document.querySelectorAll('.day-tab').forEach(function (t) {
+            const active = t === tab;
+            t.className = active
+              ? 'day-tab text-left font-label text-label-lg uppercase tracking-widest text-citrus-orange border-b-2 border-citrus-orange pb-gutter-sm'
+              : 'day-tab text-left font-label text-label-lg uppercase tracking-widest text-dark-on-surface-variant hover:text-warm-cream pb-gutter-sm';
+          });
+        });
+      });
+
+      const FALLBACK_SVG = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><rect width="120" height="120" fill="#0E2419"/><text x="60" y="64" text-anchor="middle" fill="#FF7A00" font-family="sans-serif" font-size="11" font-weight="bold">MARIO JUICY</text></svg>');
+      const GROUPS = (window.MARIO_MENU || []).map(function (g, idx) {
+        return {
+          cat: g.category,
+          slug: 'cat-' + idx,
+          items: g.items.map(function (it, i) {
+            return {
+              id: it.id,
+              no: String(i + 1).padStart(2, '0'),
+              cat: g.category,
+              name: it.name,
+              price: '₹' + it.price,
+              img: '.' + it.image
+            };
+          })
+        };
+      });
+
+      const jumpBar = document.getElementById('menu-jump-bar');
+      const root = document.getElementById('menu-sections-root');
+      const searchInput = document.getElementById('menu-search-input');
+      const menuEmpty = document.getElementById('menu-empty');
+      const detailModal = document.getElementById('detail-modal');
+
+      function openDetail(item) {
+        document.getElementById('detail-modal-title').textContent = `#${item.no} · ${item.name}`;
+        document.getElementById('detail-modal-cat').textContent = item.cat;
+        document.getElementById('detail-modal-price').textContent = item.price;
+        document.getElementById('detail-modal-img').src = item.img;
+        document.getElementById('detail-modal-desc').textContent = `Menu Item #${item.no} under ${item.cat}. GST included. Add ice cream to any juice or milkshake for Rs. 20/- extra; parcel charge Rs. 5 per glass. Illustrative product imagery.`;
+        detailModal.showModal();
+      }
+
+      GROUPS.forEach(function (g, idx) {
+        const numLabel = String(idx + 1).padStart(2, '0') + ' / ' + String(GROUPS.length).padStart(2, '0');
+        const catImg = (g.items[0] && g.items[0].img) ? g.items[0].img : FALLBACK_SVG;
+
+        const a = document.createElement('a');
+        a.href = '#' + g.slug;
+        a.setAttribute('data-jump-slug', g.slug);
+        a.className = 'menu-jump-link px-gutter-sm py-gutter-xs rounded-full border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface-variant font-label text-label-sm uppercase tracking-wider hover:border-citrus-orange hover:text-warm-cream transition-colors duration-state-change shrink-0';
+        a.textContent = `${String(idx + 1).padStart(2, '0')}. ${g.cat.replace(/^\d+\.\s*/, '')}`;
+        jumpBar.appendChild(a);
+
+        const sec = document.createElement('section');
+        sec.id = g.slug;
+        sec.className = 'menu-cat-section scroll-mt-44 md:scroll-mt-48 flex flex-col lg:flex-row items-start gap-gutter-xl lg:gap-gutter-2xl py-gutter-2xl border-b border-dark-outline-variant';
+
+        const leftCol = document.createElement('div');
+        leftCol.className = 'w-full lg:w-[55%] lg:sticky lg:top-24 shrink-0 stage-3d';
+        leftCol.innerHTML = `
+          <div class="tilt-target w-full h-72 sm:h-96 lg:h-[calc(100vh-8rem)] rounded-3xl overflow-hidden bg-deep-forest border border-dark-outline-variant shadow-[0_25px_60px_-15px_rgba(0,0,0,0.75)]">
+            <img src="${catImg}" alt="${g.cat}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=FALLBACK_SVG;" class="w-full h-full object-cover transition-transform duration-surface-enter hover:scale-105 block" />
+          </div>
+        `;
+        sec.appendChild(leftCol);
+
+        const rightCol = document.createElement('div');
+        rightCol.className = 'w-full lg:w-[45%] flex flex-col gap-gutter-lg';
+
+        const hdr = document.createElement('div');
+        hdr.className = 'flex flex-col gap-gutter-xs border-b border-dark-outline pb-gutter-md';
+        hdr.innerHTML = `
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm uppercase tracking-widest text-citrus-orange tabular-nums">${numLabel}</span>
+            <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface-variant tabular-nums">${String(g.items.length).padStart(2, '0')} ITEMS</span>
+          </div>
+          <h3 class="font-croissant text-headline-lg-mobile md:text-headline-lg text-warm-cream uppercase">${g.cat.replace(/^\d+\.\s*/, '')}</h3>
+        `;
+        rightCol.appendChild(hdr);
+
+        const list = document.createElement('div');
+        list.className = 'flex flex-col';
+        g.items.forEach(function (item) {
+          const row = document.createElement('article');
+          row.className = 'menu-row group flex items-center justify-between gap-gutter-md py-gutter-md border-b border-dark-outline-variant hover:border-citrus-orange transition-colors duration-state-change';
+          row.setAttribute('data-search', (item.no + ' ' + item.cat + ' ' + item.name).toLowerCase());
+          row.innerHTML = `
+            <h4 class="font-croissant text-body-md sm:text-body-lg text-warm-cream group-hover:text-citrus-orange transition-colors duration-state-change min-w-0 break-words">${item.name}</h4>
+            <span class="font-title text-title-lg text-mango-yellow tabular-nums shrink-0">${item.price}</span>
+          `;
+          list.appendChild(row);
+        });
+        rightCol.appendChild(list);
+        sec.appendChild(rightCol);
+        root.appendChild(sec);
+      });
+
+      function filterAll() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        let totalVisible = 0;
+        document.querySelectorAll('.menu-cat-section').forEach(function (sec) {
+          let secVisible = 0;
+          sec.querySelectorAll('.menu-row').forEach(function (row) {
+            const match = q.length === 0 || row.getAttribute('data-search').includes(q);
+            row.hidden = !match;
+            if (match) { secVisible++; totalVisible++; }
+          });
+          sec.hidden = secVisible === 0;
+        });
+        menuEmpty.hidden = totalVisible > 0;
+      }
+
+      searchInput.addEventListener('input', filterAll);
+      document.getElementById('menu-search-form').addEventListener('submit', function (e) { e.preventDefault(); filterAll(); });
+      document.getElementById('detail-modal-close').addEventListener('click', function () { detailModal.close(); });
+      document.getElementById('detail-modal-done').addEventListener('click', function () { detailModal.close(); });
+
+      const lightbox = document.getElementById('lightbox-modal');
+      document.querySelectorAll('.gallery-trigger').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.getElementById('lightbox-img').src = btn.getAttribute('data-img');
+          document.getElementById('lightbox-caption').textContent = btn.getAttribute('data-caption');
+          lightbox.showModal();
+        });
+      });
+      document.getElementById('lightbox-close').addEventListener('click', function () { lightbox.close(); });
+
+      // 5. KVART-style Scroll Reveals & Active Nav Highlighting
+      document.querySelectorAll('section h2, section h3, .gallery-trigger').forEach(function (el) {
+        el.classList.add('reveal-on-scroll');
+      });
+      if ('IntersectionObserver' in window) {
+        const revealObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal-on-scroll').forEach(function (el) { revealObs.observe(el); });
+
+        const navLinks = document.querySelectorAll('header nav a');
+        const secObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = '#' + entry.target.id;
+              navLinks.forEach(function (link) {
+                const active = link.getAttribute('href') === id;
+                link.classList.toggle('text-citrus-orange', active);
+                link.classList.toggle('text-dark-on-surface-variant', !active);
+              });
+            }
+          });
+        }, { rootMargin: '-40% 0px -50% 0px' });
+        document.querySelectorAll('main section[id]').forEach(function (sec) { secObs.observe(sec); });
+
+        const jumpLinks = document.querySelectorAll('.menu-jump-link');
+        const catObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const slug = entry.target.id;
+              jumpLinks.forEach(function (link) {
+                const active = link.getAttribute('data-jump-slug') === slug;
+                link.classList.toggle('border-citrus-orange', active);
+                link.classList.toggle('text-warm-cream', active);
+                link.classList.toggle('bg-dark-surface-container', active);
+                link.classList.toggle('border-dark-outline-variant', !active);
+                link.classList.toggle('text-dark-on-surface-variant', !active);
+                link.classList.toggle('bg-dark-surface-container-low', !active);
+                if (active) {
+                  jumpBar.scrollLeft = link.offsetLeft - (jumpBar.clientWidth / 2) + (link.clientWidth / 2);
+                }
+              });
+            }
+          });
+        }, { rootMargin: '-30% 0px -60% 0px' });
+        document.querySelectorAll('.menu-cat-section').forEach(function (sec) { catObs.observe(sec); });
+      } else {
+        document.querySelectorAll('.reveal-on-scroll').forEach(function (el) { el.classList.add('is-visible'); });
+      }
+
+      // 6. Editorial Pointer Follower (desktop fine-pointer only; hidden on touch)
+      if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        const cursor = document.createElement('div');
+        cursor.id = 'kvart-cursor';
+        document.body.appendChild(cursor);
+        window.addEventListener('mousemove', function (e) {
+          cursor.style.opacity = '1';
+          cursor.style.left = e.clientX + 'px';
+          cursor.style.top = e.clientY + 'px';
+        }, { passive: true });
+        window.addEventListener('touchstart', function () { cursor.style.opacity = '0'; }, { passive: true });
+        document.addEventListener('mouseleave', function () { cursor.style.opacity = '0'; });
+        document.querySelectorAll('a, button, .menu-row').forEach(function (el) {
+          el.addEventListener('mouseenter', function () { cursor.classList.add('is-active'); });
+          el.addEventListener('mouseleave', function () { cursor.classList.remove('is-active'); });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
